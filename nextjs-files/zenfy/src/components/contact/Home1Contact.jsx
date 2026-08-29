@@ -1,6 +1,11 @@
+"use client";
 import React from "react";
+import useContactForm from "@/hooks/useContactForm";
 
 const Home1Contact = () => {
+  const { values, status, statusMessage, handleChange, handleSubmit } =
+    useContactForm();
+
   return (
     <>
       <div className="contact-section">
@@ -128,55 +133,124 @@ const Home1Contact = () => {
               <div className="contact-form-wrap">
                 <div className="contact-form-area">
                   <h3>Your Success Starts Here!</h3>
-                  <form>
+                  <form onSubmit={handleSubmit}>
                     <div className="row">
                       <div className="col-lg-6 mb-20">
                         <div className="form-inner">
                           <label>Full Name</label>
-                          <input type="text" />
+                          <input
+                            type="text"
+                            name="name"
+                            value={values.name}
+                            onChange={handleChange}
+                          />
                         </div>
                       </div>
                       <div className="col-lg-6 mb-20">
                         <div className="form-inner">
-                          <label>Company / Organization *</label>
-                          <input type="text" />
+                          <label>Company / Organization</label>
+                          <input
+                            type="text"
+                            name="company"
+                            value={values.company}
+                            onChange={handleChange}
+                          />
                         </div>
                       </div>
                       <div className="col-lg-6 mb-20">
                         <div className="form-inner">
                           <label>Phone *</label>
-                          <input type="text" />
+                          <input
+                            type="text"
+                            name="phone"
+                            value={values.phone}
+                            onChange={handleChange}
+                            required
+                          />
                         </div>
                       </div>
                       <div className="col-lg-6 mb-20">
                         <div className="form-inner">
                           <label>Company email *</label>
-                          <input type="email" />
+                          <input
+                            type="email"
+                            name="email"
+                            value={values.email}
+                            onChange={handleChange}
+                            required
+                          />
                         </div>
                       </div>
                       <div className="col-lg-12 mb-20">
                         <div className="form-inner">
                           <label>Your Subject *</label>
-                          <input type="text" />
+                          <input
+                            type="text"
+                            name="subject"
+                            value={values.subject}
+                            onChange={handleChange}
+                            required
+                          />
                         </div>
                       </div>
                       <div className="col-lg-12 mb-30">
                         <div className="form-inner">
                           <label>Message *</label>
-                          <textarea defaultValue={""} />
+                          <textarea
+                            name="message"
+                            value={values.message}
+                            onChange={handleChange}
+                            required
+                          />
                         </div>
                       </div>
+                      <input
+                        type="text"
+                        name="website"
+                        value={values.website}
+                        onChange={handleChange}
+                        tabIndex={-1}
+                        autoComplete="off"
+                        aria-hidden="true"
+                        style={{
+                          position: "absolute",
+                          left: "-9999px",
+                          width: "1px",
+                          height: "1px",
+                          opacity: 0,
+                        }}
+                      />
                       <div className="col-lg-12">
                         <div className="form-inner">
                           <button
                             className="primary-btn2"
                             type="submit"
-                            data-text="Submit Now"
+                            data-text={
+                              status === "sending" ? "Sending" : "Submit Now"
+                            }
+                            disabled={status === "sending"}
                           >
-                            <span>Submit Now</span>
+                            <span>
+                              {status === "sending" ? "Sending" : "Submit Now"}
+                            </span>
                           </button>
                         </div>
                       </div>
+                      {statusMessage && (
+                        <div className="col-lg-12">
+                          <p
+                            role="status"
+                            aria-live="polite"
+                            style={{
+                              marginTop: "16px",
+                              fontWeight: 600,
+                              color: status === "error" ? "#8a1f11" : "#14532d",
+                            }}
+                          >
+                            {statusMessage}
+                          </p>
+                        </div>
+                      )}
                     </div>
                   </form>
                 </div>

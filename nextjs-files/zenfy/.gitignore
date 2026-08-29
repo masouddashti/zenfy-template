@@ -1,3 +1,8 @@
 .vercel
 node_modules/
 .next/
+
+# env files
+.env
+.env.local
+.env.*.local
