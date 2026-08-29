@@ -1,5 +1,3 @@
-"use client";
-import { useEffect } from "react";
 import { Inter, Roboto_Mono, Hanken_Grotesk } from "next/font/google";
 import "../../public/assets/css/bootstrap-icons.css";
 import "../../public/assets/css/boxicons.min.css";
@@ -13,9 +11,7 @@ import "react-datepicker/dist/react-datepicker.css";
 import "../../public/assets/css/bootstrap.min.css";
 import "yet-another-react-lightbox/styles.css";
 import "../../public/assets/css/style.css";
-import ScrollProgress from "@/components/common/ScrollProgress";
-import ThemeSwitch from "@/components/common/Theme";
-import useWow from "@/hooks/useWow";
+import ClientRuntime from "@/components/layout/ClientRuntime";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -28,25 +24,28 @@ const hankenGrotesk = Hanken_Grotesk({
   variable: "--font-hankenGrotesk",
   display: "swap",
 });
-export default function RootLayout({ children }) {
-  useWow();
 
-  useEffect(() => {
-    require("bootstrap/dist/js/bootstrap.bundle.min.js");
-  }, []);
+const SITE_TITLE = "SumSmart Financial Services | Tax, Accounting & Advisory in Ottawa";
+
+export const metadata = {
+  metadataBase: new URL("https://sumsmart.ca"),
+  title: {
+    default: SITE_TITLE,
+    template: "%s | SumSmart Financial Services",
+  },
+  icons: {
+    icon: "/assets/img/sm-logo.svg",
+  },
+  openGraph: {
+    locale: "en-CA",
+  },
+};
+
+export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${inter.variable} ${hankenGrotesk.variable}`}>
-      <head>
-        <link
-          rel="icon"
-          href="/assets/img/sm-logo.svg"
-          type="image/svg+xml"
-        />
-        <title>SumSmart Financial Services | Tax, Accounting &amp; Advisory in Ottawa</title>
-      </head>
       <body>
-        <ScrollProgress />
-        <ThemeSwitch />
+        <ClientRuntime />
         {children}
       </body>
     </html>
