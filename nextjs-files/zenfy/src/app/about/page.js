@@ -14,6 +14,7 @@ import SwiperCore, {
   Navigation,
   Pagination,
 } from "swiper";
+import Image from "next/image";
 import Link from "next/link";
 import useWow from "@/hooks/useWow";
 SwiperCore.use([Autoplay, EffectFade, Navigation, Pagination]);
@@ -67,9 +68,9 @@ const Aboutpage = () => {
         id="about-section"
       >
         <div className="container">
-          <div className="row mb-90">
+          <div className="row mb-90 align-items-center g-5">
             <div
-              className="col-lg-9 wow animate fadeInUp"
+              className="col-lg-7 wow animate fadeInUp"
               data-wow-delay="200ms"
               data-wow-duration="2000ms"
             >
@@ -99,20 +100,37 @@ const Aboutpage = () => {
                     </svg>
                   </span>
                   <h2>
-                    We are a Startup agency working with young talents on
-                    delivering unique ideas and creative work.
+                    We help individuals and businesses across Ottawa earn smart
+                    and protect smarter.
                   </h2>
                   <p>
-                    Where innovation meets passion in a journey that started
-                    with a simple idea and a shared dream. Founded in recent
-                    year we embarked on a mission to bring the new innovation
-                    and introduce the technology. From humble beginnings to our
-                    current aspirations, every step has been fueled by a
-                    relentless commitment
+                    SumSmart Financial Services provides expert tax filing,
+                    bookkeeping, payroll, incorporation, and financial advisory.
+                    Our mission is simple — to make your finances clear,
+                    compliant, and stress-free. We combine deep expertise with
+                    modern tools and a genuinely personal approach, so you
+                    always understand your numbers and feel confident about your
+                    financial decisions.
                   </p>
                 </div>
               </div>
             </div>
+            <div
+              className="col-lg-5 wow animate fadeInRight"
+              data-wow-delay="400ms"
+              data-wow-duration="2000ms"
+            >
+              <div style={{ position: "relative", width: "100%", minHeight: "clamp(360px, 55vw, 580px)", borderRadius: "12px", overflow: "hidden" }}>
+                <Image
+                  src="/assets/img/home1/about-founder.jpg"
+                  alt="SumSmart Financial Services team member"
+                  fill
+                  style={{ objectFit: "cover", objectPosition: "center 20%" }}
+                  sizes="(max-width: 991px) 100vw, 41vw"
+                />
+              </div>
+            </div>
+            {/* Stats block commented out — restore when real verified numbers are available
             <div
               className="col-lg-3 d-flex justify-content-lg-end wow animate fadeInRight"
               data-wow-delay="200ms"
@@ -198,6 +216,7 @@ const Aboutpage = () => {
                 </ul>
               </div>
             </div>
+            */}
           </div>
         </div>
         <div className="about-bottom-area">
@@ -216,11 +235,9 @@ const Aboutpage = () => {
                     />
                   </div>
                   <div className="content">
-                    <h4>Expertise and Innovation</h4>
+                    <h4>Integrity</h4>
                     <p>
-                      We pride ourselves staying at the front of innovation,
-                      constantly pushing boundaries a redefining what's
-                      possible.
+                      Honest, transparent advice you can rely on.
                     </p>
                   </div>
                 </div>
@@ -238,10 +255,9 @@ const Aboutpage = () => {
                     />
                   </div>
                   <div className="content">
-                    <h4>Transparent Process</h4>
+                    <h4>Clarity</h4>
                     <p>
-                      Our transparent process is designed to demystify the
-                      journey from concept to delivery.
+                      Complex finances explained in plain language.
                     </p>
                   </div>
                 </div>
@@ -259,11 +275,9 @@ const Aboutpage = () => {
                     />
                   </div>
                   <div className="content">
-                    <h4>Client-Centric Approach</h4>
+                    <h4>Trust</h4>
                     <p>
-                      Our dedicated team takes the time to listen, &amp;
-                      collaborate, ensuring that every interaction a step
-                      towards your success.
+                      A 5.0 Google rating from 58+ happy clients.
                     </p>
                   </div>
                 </div>
@@ -281,10 +295,9 @@ const Aboutpage = () => {
                     />
                   </div>
                   <div className="content">
-                    <h4>Cost-Effective</h4>
+                    <h4>Empowerment</h4>
                     <p>
-                      Our commitment to providing cost-effective solutions is
-                      ingrained in our mission.
+                      We help you make confident financial decisions.
                     </p>
                   </div>
                 </div>
@@ -293,6 +306,7 @@ const Aboutpage = () => {
           </div>
         </div>
       </div>
+      {/* Partnership logos commented out — no real partner logos yet
       <div className="partnership-area mb-120">
         <div className="container">
           <div className="row">
@@ -573,6 +587,7 @@ const Aboutpage = () => {
           </div>
         </div>
       </div>
+      */}
 
       <div className="home2-process-section two mb-120">
         <div className="container">
@@ -590,7 +605,7 @@ const Aboutpage = () => {
               >
                 <path d="M3.7081 12.9544C3.41861 13.1128 3.09011 12.8352 3.14861 12.4808L3.7711 8.69694L1.12886 6.01223C0.882112 5.76104 1.01036 5.30186 1.34111 5.25226L5.0146 4.69548L6.6526 1.23399C6.80035 0.922003 7.2001 0.922003 7.34785 1.23399L8.98584 4.69548L12.6593 5.25226C12.9901 5.30186 13.1183 5.76104 12.8708 6.01223L10.2293 8.69694L10.8518 12.4808C10.9103 12.8352 10.5818 13.1128 10.2923 12.9544L6.9991 11.1497L3.7081 12.9544Z" />
               </svg>
-              Working Process
+              Our Process
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 width={14}
@@ -601,7 +616,7 @@ const Aboutpage = () => {
               </svg>
             </span>
             <h2>
-              Bringing the best IT <span> Vendors To You.</span>
+              How We <span>Work.</span>
             </h2>
           </div>
         </div>
@@ -624,11 +639,10 @@ const Aboutpage = () => {
                           </div>
                         </div>
                         <div className="content">
-                          <h4>Client Consultation</h4>
+                          <h4>Free Consultation</h4>
                           <p>
-                            Sed accumsan sem cursus luctus porta. amem Phasellu
-                            du enim, efficitur quis velit ac, fringilla posuere
-                            leo fusci.
+                            We start with a conversation to understand your
+                            situation, goals, and what you need from us.
                           </p>
                         </div>
                       </div>
@@ -646,11 +660,10 @@ const Aboutpage = () => {
                           </div>
                         </div>
                         <div className="content">
-                          <h4>Strategy Development</h4>
+                          <h4>Document Review</h4>
                           <p>
-                            Sed accumsan sem cursus luctus porta. amem Phasellu
-                            du enim, efficitur quis velit ac, fringilla posuere
-                            leo fusci.
+                            We review your financial documents and identify
+                            exactly what needs to be done.
                           </p>
                         </div>
                       </div>
@@ -668,11 +681,10 @@ const Aboutpage = () => {
                           </div>
                         </div>
                         <div className="content">
-                          <h4>Market Research</h4>
+                          <h4>Accurate Filing</h4>
                           <p>
-                            Sed accumsan sem cursus luctus porta. amem Phasellu
-                            du enim, efficitur quis velit ac, fringilla posuere
-                            leo fusci.
+                            We prepare and file your returns or complete your
+                            bookkeeping with precision and full CRA compliance.
                           </p>
                         </div>
                       </div>
@@ -690,11 +702,10 @@ const Aboutpage = () => {
                           </div>
                         </div>
                         <div className="content">
-                          <h4>Campaign Planning</h4>
+                          <h4>Your Review</h4>
                           <p>
-                            Sed accumsan sem cursus luctus porta. amem Phasellu
-                            du enim, efficitur quis velit ac, fringilla posuere
-                            leo fusci.
+                            We walk you through the results so you fully
+                            understand your finances before anything is filed.
                           </p>
                         </div>
                       </div>
@@ -708,11 +719,10 @@ const Aboutpage = () => {
                           </div>
                         </div>
                         <div className="content">
-                          <h4>Campaign Planning</h4>
+                          <h4>Ongoing Support</h4>
                           <p>
-                            Sed accumsan sem cursus luctus porta. amem Phasellu
-                            du enim, efficitur quis velit ac, fringilla posuere
-                            leo fusci.
+                            We stay available year-round for follow-ups,
+                            questions, and planning ahead.
                           </p>
                         </div>
                       </div>
@@ -724,7 +734,7 @@ const Aboutpage = () => {
                     <i className="bi bi-arrow-left" />
                   </div>
                   <div className="content">
-                    <p>Overcome the IT Challenges</p>
+                    <p>Step by Step</p>
                   </div>
                   <div className="slider-btn home2-process-next">
                     <i className="bi bi-arrow-right" />
@@ -736,14 +746,10 @@ const Aboutpage = () => {
         </div>
       </div>
 
-      <Home5whyChoose />
+      {/* Commented out — template components with fake data. Restore once real content is ready:
+          Home5whyChoose, Home4award, Home5Team, Home5Blog */}
 
-      <Home4award />
-
-      <Home5Team />
-
-      <Home5Blog />
-
+      {/* Inline contact section commented out — MainLayout Footer covers contact details
       <div className="contact-section">
         <div className="container">
           <div className="row g-lg-4 gy-5">
@@ -941,6 +947,8 @@ const Aboutpage = () => {
           </div>
         </div>
       </div>
+      */}
+      {/* Inline footer commented out — MainLayout renders the real Footer
       <footer className="footer-section">
         <div className="container">
           <div className="footer-top">
@@ -1235,6 +1243,7 @@ const Aboutpage = () => {
           </div>
         </div>
       </footer>
+      */}
     </MainLayout>
   );
 };

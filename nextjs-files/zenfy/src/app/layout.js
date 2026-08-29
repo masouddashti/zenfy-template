@@ -39,11 +39,10 @@ export default function RootLayout({ children }) {
       <head>
         <link
           rel="icon"
-          href="/public/assets/img/sm-logo.svg"
-          type="image/x-icon"
-          sizes="16x16"
+          href="/assets/img/sm-logo.svg"
+          type="image/svg+xml"
         />
-        <title>Zenfy - Software, SaaS &amp; Digital Agency Template</title>
+        <title>SumSmart Financial Services | Tax, Accounting &amp; Advisory in Ottawa</title>
       </head>
       <body>
         <ScrollProgress />

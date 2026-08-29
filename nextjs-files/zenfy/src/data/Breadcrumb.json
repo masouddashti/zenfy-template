@@ -2,8 +2,8 @@
     {
         "id": "1",
         "slug": "/service",
-        "name": "SOLUTIONS",
-        "pageTitle": "Services & Solutions.",
+        "name": "SERVICES",
+        "pageTitle": "Our Services.",
         "section_down_scroll": "#service-section"
     },
     {
@@ -101,7 +101,7 @@
         "id": "12",
         "name": "ABOUT US",
         "slug": "/about",
-        "pageTitle": "We are a IT service Company working with talents on delivering unique ideas.",
+        "pageTitle": "Ottawa's trusted partner for tax, accounting, and financial advisory.",
         "section_down_scroll": "#about-section"
     },
     {
@@ -213,14 +213,14 @@
         "id": "27",
         "name": "CONTACT US",
         "slug": "/contact",
-        "pageTitle": "Let’s Connecting With Zenfy.",
+        "pageTitle": "Let’s Talk — We’re Here to Help.",
         "section_down_scroll": "#shop"
     },
     {
         "id": "28",
         "name": "ABOUT US",
         "slug": "/about",
-        "pageTitle": "We are a IT service Company working with talents on delivering unique ideas.",
+        "pageTitle": "Ottawa's trusted partner for tax, accounting, and financial advisory.",
         "section_down_scroll": "#about-section"
     }
 ]

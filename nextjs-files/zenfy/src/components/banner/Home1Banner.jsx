@@ -70,12 +70,13 @@ const Home1Banner = () => {
                     </g>
                   </svg>
                 </span>
-                <h1>Empowering your brand in the digital universe </h1>
+                <h1>Earn Smart, Protect Smarter.</h1>
                 <p>
-                  Join us as we carve a path to success, driven by passion,
-                  powered by innovation, and fueled by the collective spirit of
-                  our team. we believe in the power of bold ideas, and we're
-                  here to turn them into reality.{" "}
+                  SumSmart empowers individuals and businesses with accurate
+                  financial information and strategic advice — expert tax
+                  solutions, insightful reporting, and dependable financial
+                  strategies that help you make confident decisions and reach
+                  your goals.
                 </p>
                 <div className="banner-content-bottom">
                   <Link
@@ -85,41 +86,6 @@ const Home1Banner = () => {
                   >
                     <span>Free Consultation</span>
                   </Link>
-                  <a href="https://clutch.co" className="rating-area">
-                    <div className="review">
-                      <span>Review On</span>
-                      <img
-                        className="logo-dark"
-                        src="assets/img/home1/icon/clutch-logo.svg"
-                        alt=""
-                      />
-                      <img
-                        className="logo-light"
-                        src="assets/img/home1/icon/clutch-logo-white.svg"
-                        alt=""
-                      />
-                    </div>
-                    <div className="rating">
-                      <ul className="star">
-                        <li>
-                          <i className="bi bi-star-fill" />
-                        </li>
-                        <li>
-                          <i className="bi bi-star-fill" />
-                        </li>
-                        <li>
-                          <i className="bi bi-star-fill" />
-                        </li>
-                        <li>
-                          <i className="bi bi-star-fill" />
-                        </li>
-                        <li>
-                          <i className="bi bi-star-half" />
-                        </li>
-                      </ul>
-                      <span>(50 reviews)</span>
-                    </div>
-                  </a>
                 </div>
               </div>
             </div>
@@ -144,28 +110,30 @@ const Home1Banner = () => {
         </div>
         <div className="video-area">
           <div className="badge">
-            <span className="badge__char">S</span>
             <span className="badge__char">T</span>
-            <span className="badge__char">R</span>
             <span className="badge__char">A</span>
-            <span className="badge__char">T</span>
-            <span className="badge__char">E</span>
-            <span className="badge__char">G</span>
-            <span className="badge__char">Y</span>
-            <span className="badge__char">.</span>
-            <span className="badge__char">D</span>
-            <span className="badge__char">E</span>
-            <span className="badge__char">S</span>
-            <span className="badge__char">I</span>
-            <span className="badge__char">G</span>
-            <span className="badge__char">N</span>
-            <span className="badge__char">.</span>
-            <span className="badge__char">S</span>
+            <span className="badge__char">X</span>
+            <span className="badge__char">·</span>
+            <span className="badge__char">A</span>
             <span className="badge__char">C</span>
+            <span className="badge__char">C</span>
+            <span className="badge__char">O</span>
+            <span className="badge__char">U</span>
+            <span className="badge__char">N</span>
+            <span className="badge__char">T</span>
+            <span className="badge__char">I</span>
+            <span className="badge__char">N</span>
+            <span className="badge__char">G</span>
+            <span className="badge__char">·</span>
             <span className="badge__char">A</span>
-            <span className="badge__char">L</span>
-            <span className="badge__char">E</span>
-            <span className="badge__char">.</span>
+            <span className="badge__char">D</span>
+            <span className="badge__char">V</span>
+            <span className="badge__char">I</span>
+            <span className="badge__char">S</span>
+            <span className="badge__char">O</span>
+            <span className="badge__char">R</span>
+            <span className="badge__char">Y</span>
+            <span className="badge__char">·</span>
             <div className="play">
               <a
                 style={{ cursor: "pointer" }}
@@ -183,7 +151,7 @@ const Home1Banner = () => {
             onClick={() => setOpen(true)}
             isOpen={isOpen}
             animationSpeed="350"
-            videoId="r4KpWiK08vM"
+            videoId="AGUxguf4HLc"
             ratio="16:9"
             onClose={() => setOpen(false)}
           />

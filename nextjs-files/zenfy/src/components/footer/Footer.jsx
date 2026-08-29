@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import React from "react";
 
@@ -11,50 +12,30 @@ const Footer = () => {
               <div className="col-lg-4 col-md-6">
                 <div className="footer-widget">
                   <div className="widget-title">
-                    <h4>Our Solutions</h4>
+                    <h4>Our Services</h4>
                   </div>
                   <div className="menu-container">
                     <ul className="widget-list">
                       <li>
-                        <Link href="/service/service-details">
-                          Managed Services
-                        </Link>
+                        <Link href="/service">Individual Tax Return (T1)</Link>
                       </li>
                       <li>
-                        <Link href="/service/service-details">
-                          IT Consulting &amp; Advisory
-                        </Link>
+                        <Link href="/service">Corporate Tax Return (T2)</Link>
                       </li>
                       <li>
-                        <Link href="/service/service-details">
-                          Cyber Security
-                        </Link>
-                      </li>
-                      <li>
-                        <Link href="/service/service-details">
-                          Web Development
-                        </Link>
-                      </li>
-                      <li>
-                        <Link href="/service/service-details">
-                          Mobile Development
-                        </Link>
+                        <Link href="/service">GST/HST Tax Return</Link>
                       </li>
                     </ul>
                     <ul className="widget-list">
                       <li>
-                        <Link href="/service/service-details">
-                          Cloud Services
-                        </Link>
+                        <Link href="/service">Bookkeeping Services</Link>
                       </li>
                       <li>
-                        <Link href="/service/service-details">
-                          Network Connectivity
-                        </Link>
+                        <Link href="/service">Payroll Services</Link>
                       </li>
                       <li>
-                        <Link href="/service/service-details">
-                          ERP Solutions
+                        <Link href="/service">
+                          Incorporation &amp; Business Registration
                         </Link>
                       </li>
                     </ul>
@@ -62,31 +43,39 @@ const Footer = () => {
                 </div>
               </div>
               <div className="col-lg-4 col-md-6 d-flex justify-content-lg-center justify-content-md-end justify-content-sm-start">
-                <div className="footer-logo-area">
-                  <div className="logo-bg">
-                    <img
-                      src="/assets/img/home1/footer-logo-bg.png"
-                      alt=""
-                      className="light"
-                    />
-                    <img
-                      src="/assets/img/home1/footer-logo-bg-dark.png"
-                      alt=""
-                      className="dark"
-                    />
+                <div className="footer-logo-area" style={{ textAlign: "center" }}>
+                  {/* Shared wrapper scopes the absolute centering to the circle image only,
+                      preventing the wider <p> below from shifting the 50% anchor point */}
+                  <div style={{ position: "relative", display: "inline-block" }}>
+                    <div className="logo-bg">
+                      <img
+                        src="/assets/img/home1/footer-logo-bg.png"
+                        alt=""
+                        className="light"
+                      />
+                      <img
+                        src="/assets/img/home1/footer-logo-bg-dark.png"
+                        alt=""
+                        className="dark"
+                      />
+                    </div>
+                    <div className="logo">
+                      <Link href="/" style={{ textDecoration: "none", display: "inline-block" }}>
+                        <Image
+                          src="/assets/img/home1/sumsmart-logo.png"
+                          alt="SumSmart Financial Services logo"
+                          width={150}
+                          height={150}
+                          style={{ width: "150px", height: "auto" }}
+                        />
+                      </Link>
+                    </div>
                   </div>
-                  <div className="logo">
-                    <img
-                      src="/assets/img/footer-logo.svg"
-                      alt=""
-                      className="light"
-                    />
-                    <img
-                      src="/assets/img/footer-logo-dark.svg"
-                      alt=""
-                      className="dark"
-                    />
-                  </div>
+                  <p style={{ textAlign: "center", marginTop: "16px", fontSize: "0.875rem", lineHeight: "1.5" }}>
+                    SumSmart Financial Services — Ottawa&rsquo;s trusted partner
+                    for tax, accounting, bookkeeping, and financial advisory,
+                    delivered with professionalism, accuracy, and care.
+                  </p>
                 </div>
               </div>
               <div
@@ -106,7 +95,7 @@ const Footer = () => {
                           <path d="M6.6304 0.338424C6.67018 -0.112811 7.32982 -0.112807 7.3696 0.338428L7.72654 4.38625C7.75291 4.68505 8.10454 4.83069 8.33443 4.63804L11.4491 2.02821C11.7963 1.73728 12.2627 2.20368 11.9718 2.55089L9.36197 5.66556C9.1693 5.89546 9.31496 6.24709 9.61374 6.27346L13.6615 6.6304C14.1128 6.67018 14.1128 7.32982 13.6615 7.3696L9.61374 7.72654C9.31496 7.75291 9.1693 8.10454 9.36197 8.33443L11.9718 11.4491C12.2627 11.7963 11.7963 12.2627 11.4491 11.9718L8.33443 9.36197C8.10454 9.1693 7.75291 9.31496 7.72654 9.61374L7.3696 13.6615C7.32982 14.1128 6.67018 14.1128 6.6304 13.6615L6.27346 9.61374C6.24709 9.31496 5.89546 9.1693 5.66556 9.36197L2.55089 11.9718C2.20368 12.2627 1.73729 11.7963 2.02822 11.4491L4.63804 8.33443C4.83069 8.10454 4.68504 7.75291 4.38625 7.72654L0.338424 7.3696C-0.112811 7.32982 -0.112807 6.67018 0.338428 6.6304L4.38625 6.27346C4.68505 6.24709 4.83069 5.89546 4.63804 5.66556L2.02821 2.55089C1.73728 2.20368 2.20368 1.73729 2.55089 2.02822L5.66556 4.63804C5.89546 4.83069 6.24709 4.68504 6.27346 4.38625L6.6304 0.338424Z" />
                         </g>
                       </svg>
-                      They told about
+                      Client Reviews
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
                         width={14}
@@ -118,53 +107,16 @@ const Footer = () => {
                         </g>
                       </svg>
                     </span>
-                    <h3>What Sets Us Apart?</h3>
+                    <h3>Why SumSmart?</h3>
                   </div>
                   <div className="content">
                     <p>
-                      Welcome to Zenfy, where innovation meets our passion in a
-                      journey that started with a simple idea and a shared
-                      dream.
+                      Ottawa&rsquo;s trusted partner for tax, accounting,
+                      bookkeeping, and financial advisory — with a 5.0 Google
+                      rating from 58+ reviews.
                     </p>
                   </div>
                   <ul className="rating-area">
-                    <li>
-                      <a href="https://clutch.co/" className="single-rating">
-                        <div className="review">
-                          <span>Review On</span>
-                          <img
-                            src="/assets/img/home1/icon/clutch-logo.svg"
-                            alt=""
-                            className="logo-dark"
-                          />
-                          <img
-                            src="/assets/img/home1/icon/clutch-logo-white.svg"
-                            alt=""
-                            className="logo-light"
-                          />
-                        </div>
-                        <div className="rating">
-                          <ul className="star">
-                            <li>
-                              <i className="bi bi-star-fill" />
-                            </li>
-                            <li>
-                              <i className="bi bi-star-fill" />
-                            </li>
-                            <li>
-                              <i className="bi bi-star-fill" />
-                            </li>
-                            <li>
-                              <i className="bi bi-star-fill" />
-                            </li>
-                            <li>
-                              <i className="bi bi-star-half" />
-                            </li>
-                          </ul>
-                          <span>(50 reviews)</span>
-                        </div>
-                      </a>
-                    </li>
                     <li>
                       <a
                         href="https://www.google.com/"
@@ -174,7 +126,7 @@ const Footer = () => {
                           <span>Review On</span>
                           <img
                             src="/assets/img/home1/icon/google-logo.svg"
-                            alt=""
+                            alt="Google"
                           />
                         </div>
                         <div className="rating">
@@ -192,10 +144,10 @@ const Footer = () => {
                               <i className="bi bi-star-fill" />
                             </li>
                             <li>
-                              <i className="bi bi-star-half" />
+                              <i className="bi bi-star-fill" />
                             </li>
                           </ul>
-                          <span>(50 reviews)</span>
+                          <span>(58 reviews)</span>
                         </div>
                       </a>
                     </li>
@@ -223,7 +175,7 @@ const Footer = () => {
               <div className="content">
                 <span>Call Any Time</span>
                 <h6>
-                  <a href="tel:2-965-871-8617">2-965-871-8617</a>
+                  <a href="tel:+16135135537">+1 (613) 513-5537</a>
                 </h6>
               </div>
             </div>
@@ -242,10 +194,14 @@ const Footer = () => {
                 </svg>
               </div>
               <div className="content">
-                <span>Address</span>
+                <span>Our Office</span>
                 <h6>
-                  <a href="https://www.google.com/maps/place/Egens+Lab/@23.8340712,90.3631117,17z/data=!3m1!4b1!4m6!3m5!1s0x3755c14c8682a473:0xa6c74743d52adb88!8m2!3d23.8340663!4d90.3656866!16s%2Fg%2F11rs9vlwsk?entry=ttu">
-                    Dhaka, Bangladesh
+                  <a
+                    href="https://www.google.com/maps/search/517+Rideau+St,+Ottawa,+ON+K1N+5Z5"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    517 Rideau St, Ottawa, ON K1N 5Z5
                   </a>
                 </h6>
               </div>
@@ -268,32 +224,19 @@ const Footer = () => {
                 </svg>
               </div>
               <div className="content">
-                <span>Say Hello</span>
+                <span>Email Us</span>
                 <h6>
-                  <a href="mailto:info@example.com">info@example.com</a>
+                  <a href="mailto:info@sumsmart.ca">info@sumsmart.ca</a>
                 </h6>
               </div>
             </div>
           </div>
           <div className="footer-bottom">
-            <div className="copyright-area">
+            <div className="copyright-area" style={{ width: "100%", textAlign: "center" }}>
               <p>
-                Copyright 2024 <a href="#">Zenfy</a> | Design By{" "}
-                <a href="https://www.egenslab.com/">Egens Lab</a>
+                Copyright &copy; 2026 SumSmart Financial Services. All rights
+                reserved.
               </p>
-            </div>
-            <div className="footer-bottom-right">
-              <ul>
-                <li>
-                  <a href="#">Support Policy</a>
-                </li>
-                <li>
-                  <a href="#">Terms &amp; Conditions</a>
-                </li>
-                <li>
-                  <a href="#">Privacy Policy</a>
-                </li>
-              </ul>
             </div>
           </div>
         </div>

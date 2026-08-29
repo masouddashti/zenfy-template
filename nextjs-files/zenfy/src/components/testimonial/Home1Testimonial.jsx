@@ -9,11 +9,33 @@ import SwiperCore, {
 } from "swiper";
 SwiperCore.use([Autoplay, EffectFade, Navigation, Pagination]);
 
+const InitialsAvatar = ({ initials, color }) => (
+  <div
+    style={{
+      width: "56px",
+      height: "56px",
+      flexShrink: 0,
+      borderRadius: "50%",
+      backgroundColor: color,
+      display: "flex",
+      alignItems: "center",
+      justifyContent: "center",
+      fontWeight: "700",
+      fontSize: "1rem",
+      color: "#fff",
+      letterSpacing: "0.05em",
+      userSelect: "none",
+    }}
+  >
+    {initials}
+  </div>
+);
+
 const Home1Testimonial = () => {
   const settings = useMemo(() => {
     return {
       slidesPerView: "auto",
-      speed: 1500,
+      speed: 800,
       spaceBetween: 30,
       loop: true,
       effect: "fade",
@@ -21,7 +43,7 @@ const Home1Testimonial = () => {
         crossFade: true,
       },
       autoplay: {
-        delay: 2500,
+        delay: 6000,
         disableOnInteraction: false,
       },
       navigation: {
@@ -81,7 +103,7 @@ const Home1Testimonial = () => {
                         <path d="M6.6304 0.338424C6.67018 -0.112811 7.32982 -0.112807 7.3696 0.338428L7.72654 4.38625C7.75291 4.68505 8.10454 4.83069 8.33443 4.63804L11.4491 2.02821C11.7963 1.73728 12.2627 2.20368 11.9718 2.55089L9.36197 5.66556C9.1693 5.89546 9.31496 6.24709 9.61374 6.27346L13.6615 6.6304C14.1128 6.67018 14.1128 7.32982 13.6615 7.3696L9.61374 7.72654C9.31496 7.75291 9.1693 8.10454 9.36197 8.33443L11.9718 11.4491C12.2627 11.7963 11.7963 12.2627 11.4491 11.9718L8.33443 9.36197C8.10454 9.1693 7.75291 9.31496 7.72654 9.61374L7.3696 13.6615C7.32982 14.1128 6.67018 14.1128 6.6304 13.6615L6.27346 9.61374C6.24709 9.31496 5.89546 9.1693 5.66556 9.36197L2.55089 11.9718C2.20368 12.2627 1.73729 11.7963 2.02822 11.4491L4.63804 8.33443C4.83069 8.10454 4.68504 7.75291 4.38625 7.72654L0.338424 7.3696C-0.112811 7.32982 -0.112807 6.67018 0.338428 6.6304L4.38625 6.27346C4.68505 6.24709 4.83069 5.89546 4.63804 5.66556L2.02821 2.55089C1.73728 2.20368 2.20368 1.73729 2.55089 2.02822L5.66556 4.63804C5.89546 4.83069 6.24709 4.68504 6.27346 4.38625L6.6304 0.338424Z" />
                       </g>
                     </svg>
-                    Client feedback
+                    Client Feedback
                     <svg
                       xmlns="http://www.w3.org/2000/svg"
                       width={14}
@@ -93,51 +115,14 @@ const Home1Testimonial = () => {
                       </g>
                     </svg>
                   </span>
-                  <h2>Happy Client Stories</h2>
+                  <h2>What Our Clients Say</h2>
                   <p>
-                    These voices echo the confidence and satisfaction of clients
-                    who've witnessed firsthand the impact of our solutions. At
-                    Zenfy, our clients aren't just partners.
+                    Real words from real clients. We&#39;re proud to earn the
+                    trust of individuals and businesses across Ottawa with
+                    results that speak for themselves.
                   </p>
                 </div>
                 <ul className="rating-area">
-                  <li>
-                    <a href="https://clutch.co" className="single-rating">
-                      <div className="review">
-                        <span>Review On</span>
-                        <img
-                          className="logo-dark"
-                          src="assets/img/home1/icon/clutch-logo.svg"
-                          alt=""
-                        />
-                        <img
-                          className="logo-light"
-                          src="assets/img/home1/icon/clutch-logo-white.svg"
-                          alt=""
-                        />
-                      </div>
-                      <div className="rating">
-                        <ul className="star">
-                          <li>
-                            <i className="bi bi-star-fill" />
-                          </li>
-                          <li>
-                            <i className="bi bi-star-fill" />
-                          </li>
-                          <li>
-                            <i className="bi bi-star-fill" />
-                          </li>
-                          <li>
-                            <i className="bi bi-star-fill" />
-                          </li>
-                          <li>
-                            <i className="bi bi-star-half" />
-                          </li>
-                        </ul>
-                        <span>(50 reviews)</span>
-                      </div>
-                    </a>
-                  </li>
                   <li>
                     <a
                       href="https://www.google.com/"
@@ -147,7 +132,7 @@ const Home1Testimonial = () => {
                         <span>Review On</span>
                         <img
                           src="assets/img/home1/icon/google-logo.svg"
-                          alt=""
+                          alt="Google"
                         />
                       </div>
                       <div className="rating">
@@ -165,10 +150,10 @@ const Home1Testimonial = () => {
                             <i className="bi bi-star-fill" />
                           </li>
                           <li>
-                            <i className="bi bi-star-half" />
+                            <i className="bi bi-star-fill" />
                           </li>
                         </ul>
-                        <span>(50 reviews)</span>
+                        <span>(58 reviews)</span>
                       </div>
                     </a>
                   </li>
@@ -188,124 +173,90 @@ const Home1Testimonial = () => {
                   <div className="swiper-wrapper">
                     <SwiperSlide className="swiper-slide">
                       <div className="testimonial-card3 style-2">
-                        <span>Great Digital Marketing!</span>
+                        <span>Corporate Tax Filing Made Simple</span>
                         <p>
-                          “You can adjust the length and style of the line to
-                          match the overall design and formatting of your
-                          document. Some other divider options include dashes,
-                          stars, or even a graphical element.”
+                          &ldquo;Five-star service for corporate tax filing! The
+                          team at SumSmart made a complex process feel incredibly
+                          simple. They are organized, tech-savvy, and very
+                          thorough with Canadian tax regulations.&rdquo;
                         </p>
                         <div className="author-and-logo-area">
                           <div className="author-area">
                             <div className="author-img">
-                              <img
-                                src="assets/img/home2/testi-author-05.png"
-                                alt=""
-                              />
+                              <InitialsAvatar initials="SB" color="#4A90D9" />
                             </div>
                             <div className="content">
-                              <h6>Luke Julian</h6>
-                              <span>CEO At astra.com</span>
+                              <h6>Sajad Behjat</h6>
+                              <span>Verified Google Review</span>
                             </div>
-                          </div>
-                          <div className="logo">
-                            <img
-                              src="assets/img/home1/icon/testimonial-card-logo1.svg"
-                              alt=""
-                            />
                           </div>
                         </div>
                       </div>
                     </SwiperSlide>
                     <SwiperSlide className="swiper-slide">
                       <div className="testimonial-card3 style-2">
-                        <span>Great Consulting!</span>
+                        <span>A Game-Changer for My Business</span>
                         <p>
-                          “The line's length and style can be changed to better
-                          fit your document's general layout and style. Stars,
-                          dashes, or even a graphical element are some other
-                          divider alternatives.”
+                          &ldquo;SumSmart has been a game-changer for my
+                          business. They manage my bookkeeping with incredible
+                          precision and are true experts when it comes to HST
+                          and GST filings. Professional, punctual, and highly
+                          skilled.&rdquo;
                         </p>
                         <div className="author-and-logo-area">
                           <div className="author-area">
                             <div className="author-img">
-                              <img
-                                src="assets/img/home2/testi-author-01.png"
-                                alt=""
-                              />
+                              <InitialsAvatar initials="HG" color="#27AE60" />
                             </div>
                             <div className="content">
-                              <h6>David Beckham</h6>
-                              <span>CEO At astra.com</span>
+                              <h6>Hassan Gerami</h6>
+                              <span>Verified Google Review</span>
                             </div>
-                          </div>
-                          <div className="logo">
-                            <img
-                              src="assets/img/home1/icon/testimonial-card-logo2.svg"
-                              alt=""
-                            />
                           </div>
                         </div>
                       </div>
                     </SwiperSlide>
                     <SwiperSlide className="swiper-slide">
                       <div className="testimonial-card3 style-2">
-                        <span>Great Digital Marketing!</span>
+                        <span>Reliable & Expert Financial Services</span>
                         <p>
-                          “You can adjust the length and style of the line to
-                          match the overall design and formatting of your
-                          document. Some other divider options include dashes,
-                          stars, or even a graphical element.”
+                          &ldquo;Highly knowledgeable, professional, and
+                          genuinely cares about clients&#39; financial success.
+                          SumSmart provides comprehensive and reliable financial
+                          services. I highly recommend them for trustworthy and
+                          expert financial advice.&rdquo;
                         </p>
                         <div className="author-and-logo-area">
                           <div className="author-area">
                             <div className="author-img">
-                              <img
-                                src="assets/img/home2/testi-author-02.png"
-                                alt=""
-                              />
+                              <InitialsAvatar initials="ED" color="#8E44AD" />
                             </div>
                             <div className="content">
-                              <h6>Daniel Scoot</h6>
-                              <span>CEO At astra.com</span>
+                              <h6>Ehsan Dabiran</h6>
+                              <span>Verified Google Review</span>
                             </div>
-                          </div>
-                          <div className="logo">
-                            <img
-                              src="assets/img/home1/icon/testimonial-card-logo3.svg"
-                              alt=""
-                            />
                           </div>
                         </div>
                       </div>
                     </SwiperSlide>
                     <SwiperSlide className="swiper-slide">
                       <div className="testimonial-card3 style-2">
-                        <span>Great Consulting!</span>
+                        <span>Professional & Responsive</span>
                         <p>
-                          “The line's length and style can be changed to better
-                          fit your document's general layout and style. Stars,
-                          dashes, or even a graphical element are some other
-                          divider alternatives.”
+                          &ldquo;I had a great experience with SumSmart. They
+                          were professional, responsive, and very helpful with
+                          my tax questions. Definitely recommend their
+                          services.&rdquo;
                         </p>
                         <div className="author-and-logo-area">
                           <div className="author-area">
                             <div className="author-img">
-                              <img
-                                src="assets/img/home2/testi-author-03.png"
-                                alt=""
-                              />
+                              <InitialsAvatar initials="NS" color="#E67E22" />
                             </div>
                             <div className="content">
-                              <h6>Flurance Miyagi</h6>
-                              <span>CEO At astra.com</span>
+                              <h6>Niloufar Samadzadeh</h6>
+                              <span>Verified Google Review</span>
                             </div>
-                          </div>
-                          <div className="logo">
-                            <img
-                              src="assets/img/home1/icon/testimonial-card-logo4.svg"
-                              alt=""
-                            />
                           </div>
                         </div>
                       </div>
