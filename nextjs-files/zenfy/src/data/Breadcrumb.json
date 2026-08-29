@@ -28,13 +28,6 @@
         "section_down_scroll": "#service-section"
     },
     {
-        "id": "5",
-        "name": "SERVICE DETAILS",
-        "slug": "/service/service-details",
-        "pageTitle": "We are a IT service Company working with talents on delivering unique ideas.",
-        "section_down_scroll": "#service-section"
-    },
-    {
         "id": "6",
         "name": "CASE STUDY",
         "slug": "/case-study",
