@@ -94,13 +94,22 @@ const Home1Banner = () => {
                 <Swiper {...settings} className="swiper banner-img-slider">
                   <div className="swiper-wrapper">
                     <SwiperSlide className="swiper-slide">
-                      <img src="assets/img/home1/banner-img1.jpg" alt="" />
+                      <img
+                        src="assets/img/home1/banner-img1.jpg"
+                        alt="SumSmart Financial Services team at the reception desk of the Ottawa office"
+                      />
                     </SwiperSlide>
                     <SwiperSlide className="swiper-slide">
-                      <img src="assets/img/home1/banner-img2.jpg" alt="" />
+                      <img
+                        src="assets/img/home1/banner-img2.jpg"
+                        alt="Tax documents, a calculator, and a laptop on a desk during a financial review"
+                      />
                     </SwiperSlide>
                     <SwiperSlide className="swiper-slide">
-                      <img src="assets/img/home1/banner-img3.jpg" alt="" />
+                      <img
+                        src="assets/img/home1/banner-img3.jpg"
+                        alt="SumSmart Financial Services storefront sign at 517 Rideau St, Ottawa"
+                      />
                     </SwiperSlide>
                   </div>
                 </Swiper>

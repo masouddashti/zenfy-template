@@ -2,7 +2,7 @@ import { SITE_IMAGE } from "@/lib/seo";
 
 const TITLE = "Contact SumSmart Financial Services | Ottawa, ON";
 const DESCRIPTION =
-  "Reach SumSmart Financial Services at 517 Rideau St, Ottawa, ON, or call +1 (613) 513-5537 or +1 (343) 999-2503 for tax, bookkeeping, and payroll support.";
+  "Book a free consultation with SumSmart Financial Services in Ottawa. Call +1 (613) 513-5537 for tax filing, bookkeeping, payroll, and financial advisory.";
 
 export const metadata = {
   // Absolute: bypasses the root layout's title template so the brand name

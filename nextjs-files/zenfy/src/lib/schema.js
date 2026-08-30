@@ -1,6 +1,7 @@
 // All values here are sourced from verified business info and the live page
-// content — nothing invented. See the audit notes in the task history for
-// what was deliberately left out (opening hours, sameAs, aggregateRating).
+// content — nothing invented. No sameAs (no real social profiles exist) and
+// no aggregateRating/reviewCount (self-reported ratings are ignored or
+// penalized by Google) are included by design.
 
 export const BUSINESS_ADDRESS = {
   "@type": "PostalAddress",
@@ -20,10 +21,23 @@ export const BUSINESS_GEO = {
 export const GOOGLE_BUSINESS_MAP_URL =
   "https://www.google.com/maps?cid=14074864820875028984";
 
-// Read directly from src/app/service/page.js. The page also has a
-// "Graphic Design" card that doesn't match the verified service list and
-// looks like a leftover template artifact, so it's deliberately excluded
-// here — flagged separately, not fixed as part of this task.
+// Monday–Friday only, taken verbatim from the "Working Hours" text in
+// src/app/contact/page.js. Saturday/Sunday there just say "By appointment",
+// which isn't expressible as a time range, so it's left out rather than guessed.
+export const BUSINESS_HOURS = {
+  "@type": "OpeningHoursSpecification",
+  dayOfWeek: [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday",
+  ],
+  opens: "10:00",
+  closes: "18:00",
+};
+
+// Read directly from src/app/service/page.js.
 export const SERVICE_NAMES = [
   "Individual Tax Return (T1)",
   "Corporate Tax Return (T2)",
@@ -49,6 +63,7 @@ export const ACCOUNTING_SERVICE_SCHEMA = {
   areaServed: "Ottawa, Ontario, Canada",
   priceRange: "$$",
   hasMap: GOOGLE_BUSINESS_MAP_URL,
+  openingHoursSpecification: BUSINESS_HOURS,
   hasOfferCatalog: {
     "@type": "OfferCatalog",
     name: "Services",
@@ -70,7 +85,7 @@ export const CONTACT_PAGE_SCHEMA = {
   "@type": "ContactPage",
   name: "Contact SumSmart Financial Services",
   description:
-    "Reach SumSmart Financial Services at 517 Rideau St, Ottawa, ON, or call +1 (613) 513-5537 or +1 (343) 999-2503 for tax, bookkeeping, and payroll support.",
+    "Book a free consultation with SumSmart Financial Services in Ottawa. Call +1 (613) 513-5537 for tax filing, bookkeeping, payroll, and financial advisory.",
   url: "https://sumsmart.ca/contact",
   mainEntity: {
     "@type": "AccountingService",
@@ -78,5 +93,6 @@ export const CONTACT_PAGE_SCHEMA = {
     telephone: "+1-613-513-5537",
     email: "info@sumsmart.ca",
     address: BUSINESS_ADDRESS,
+    openingHoursSpecification: BUSINESS_HOURS,
   },
 };

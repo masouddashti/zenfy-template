@@ -96,33 +96,6 @@ const Home1Contact = () => {
                     </div>
                   </div>
                 </div>
-                <div
-                  className="social-area wow animate fadeInUp"
-                  data-wow-delay="400ms"
-                  data-wow-duration="1500ms"
-                >
-                  <h6>Social Just You Connected Us!</h6>
-                  <ul className="social-list">
-                    <li>
-                      <a href="#">
-                        <i className="bi bi-linkedin" />
-                        <span>LinkedIn</span>
-                      </a>
-                    </li>
-                    <li>
-                      <a href="#">
-                        <i className="bi bi-facebook" />
-                        <span>Facebook</span>
-                      </a>
-                    </li>
-                    <li>
-                      <a href="#">
-                        <i className="bi bi-instagram" />
-                        <span>Instagram</span>
-                      </a>
-                    </li>
-                  </ul>
-                </div>
               </div>
             </div>
             <div

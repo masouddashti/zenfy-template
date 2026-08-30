@@ -231,7 +231,7 @@ const Aboutpage = () => {
                   <div className="icon">
                     <img
                       src="assets/img/home1/icon/about-feature-card-icon1.svg"
-                      alt=""
+                      alt="Icon of a person with an idea bubble containing a dollar sign"
                     />
                   </div>
                   <div className="content">
@@ -251,7 +251,7 @@ const Aboutpage = () => {
                   <div className="icon">
                     <img
                       src="assets/img/home1/icon/about-feature-card-icon2.svg"
-                      alt=""
+                      alt="Icon of a financial report with charts and a magnifying glass"
                     />
                   </div>
                   <div className="content">
@@ -271,7 +271,7 @@ const Aboutpage = () => {
                   <div className="icon">
                     <img
                       src="assets/img/home1/icon/about-feature-card-icon3.svg"
-                      alt=""
+                      alt="Icon of two hands protecting a person"
                     />
                   </div>
                   <div className="content">
@@ -291,7 +291,7 @@ const Aboutpage = () => {
                   <div className="icon">
                     <img
                       src="assets/img/home1/icon/about-feature-card-icon4.svg"
-                      alt=""
+                      alt="Icon of a financial statement with a money bag"
                     />
                   </div>
                   <div className="content">

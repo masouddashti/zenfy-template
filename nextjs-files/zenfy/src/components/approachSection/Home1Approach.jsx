@@ -50,7 +50,10 @@ const Home1Approach = () => {
               >
                 <div className="single-approach">
                   <div className="img-area">
-                    <img src="assets/img/home1/approach-img1.png" alt="" />
+                    <img
+                      src="assets/img/home1/approach-img1.png"
+                      alt="Hands reviewing a completed personal tax return form with a calculator nearby"
+                    />
                   </div>
                   <div className="dot">
                     <span />
@@ -86,7 +89,10 @@ const Home1Approach = () => {
               >
                 <div className="single-approach">
                   <div className="img-area">
-                    <img src="assets/img/home1/approach-img2.png" alt="" />
+                    <img
+                      src="assets/img/home1/approach-img2.png"
+                      alt="Tax documents and a binder on a desk beside a laptop and coffee"
+                    />
                   </div>
                   <div className="dot">
                     <span />
@@ -122,7 +128,10 @@ const Home1Approach = () => {
               >
                 <div className="single-approach">
                   <div className="img-area">
-                    <img src="assets/img/home1/approach-img3.png" alt="" />
+                    <img
+                      src="assets/img/home1/approach-img3.png"
+                      alt="Silhouettes of two people talking in front of a city skyline"
+                    />
                   </div>
                   <div className="dot">
                     <span />
@@ -158,7 +167,10 @@ const Home1Approach = () => {
               >
                 <div className="single-approach">
                   <div className="img-area">
-                    <img src="assets/img/home1/approach-img4.png" alt="" />
+                    <img
+                      src="assets/img/home1/approach-img4.png"
+                      alt="Close-up handshake between two business professionals"
+                    />
                   </div>
                   <div className="dot">
                     <span />
