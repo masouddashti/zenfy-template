@@ -118,16 +118,24 @@ const Header1 = () => {
               <div className="sidebar-menu-wrap">
                 <ul className="main-menu">
                   <li>
-                    <Link href="/">Home</Link>
+                    <Link href="/" style={{ textDecoration: "none" }}>
+                      Home
+                    </Link>
                   </li>
                   <li>
-                    <Link href="/service">Services</Link>
+                    <Link href="/service" style={{ textDecoration: "none" }}>
+                      Services
+                    </Link>
                   </li>
                   <li>
-                    <Link href="/about">About</Link>
+                    <Link href="/about" style={{ textDecoration: "none" }}>
+                      About
+                    </Link>
                   </li>
                   <li>
-                    <Link href="/contact">Contact</Link>
+                    <Link href="/contact" style={{ textDecoration: "none" }}>
+                      Contact
+                    </Link>
                   </li>
                 </ul>
               </div>
@@ -232,7 +240,11 @@ const Header1 = () => {
                       icon === true ? "menu-item-has-children" : ""
                     }`}
                   >
-                    <Link href={link} className="drop-down">
+                    <Link
+                      href={link}
+                      className="drop-down"
+                      style={{ textDecoration: "none" }}
+                    >
                       {label}
                     </Link>
                     {icon && (
