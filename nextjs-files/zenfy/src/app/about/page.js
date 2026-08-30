@@ -1,11 +1,7 @@
 "use client";
 import React, { useMemo } from "react";
-import Home4award from "@/components/award/Home4award";
-import Home5Blog from "@/components/blog/Home5Blog";
 import CountUp from "react-countup";
 import MainLayout from "@/components/layout/MainLayout";
-import Home5Team from "@/components/team/Home5Team";
-import Home5whyChoose from "@/components/why-choose/Home5whyChoose";
 
 import { Swiper, SwiperSlide } from "swiper/react";
 import SwiperCore, {
@@ -745,9 +741,6 @@ const Aboutpage = () => {
           </div>
         </div>
       </div>
-
-      {/* Commented out — template components with fake data. Restore once real content is ready:
-          Home5whyChoose, Home4award, Home5Team, Home5Blog */}
     </MainLayout>
   );
 };
