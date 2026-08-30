@@ -12,6 +12,7 @@ import "../../public/assets/css/bootstrap.min.css";
 import "yet-another-react-lightbox/styles.css";
 import "../../public/assets/css/style.css";
 import ClientRuntime from "@/components/layout/ClientRuntime";
+import { SITE_IMAGE } from "@/lib/seo";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -29,6 +30,7 @@ const SITE_TITLE = "SumSmart Financial Services | Tax, Accounting & Advisory in 
 
 export const metadata = {
   metadataBase: new URL("https://sumsmart.ca"),
+  // Fallback for any future route that doesn't set its own absolute title.
   title: {
     default: SITE_TITLE,
     template: "%s | SumSmart Financial Services",
@@ -37,7 +39,14 @@ export const metadata = {
     icon: "/assets/img/sm-logo.svg",
   },
   openGraph: {
+    siteName: "SumSmart Financial Services",
     locale: "en-CA",
+    type: "website",
+    images: [SITE_IMAGE],
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: [SITE_IMAGE.url],
   },
 };
 

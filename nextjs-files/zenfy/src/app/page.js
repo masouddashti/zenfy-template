@@ -12,30 +12,36 @@ import Home1BannerMarquee from "@/components/marquee/Home1BannerMarquee";
 import Home1Solution from "@/components/solution/Home1Solution";
 import Home1Testimonial from "@/components/testimonial/Home1Testimonial";
 import Home1WorkProcess from "@/components/workProcess/Home1WorkProcess";
+import { SITE_IMAGE } from "@/lib/seo";
 
-const TITLE = "SumSmart Financial Services | Tax, Accounting & Advisory in Ottawa";
+const TITLE = "SumSmart Financial Services | Ottawa Tax & Accounting";
 const DESCRIPTION =
-  "SumSmart Financial Services is Ottawa's trusted partner for tax filing (T1, T2, GST/HST), bookkeeping, payroll, incorporation, and financial advisory. Earn Smart, Protect Smarter.";
+  "Tax filing (T1, T2, GST/HST), bookkeeping, payroll, and financial advisory for individuals and businesses in Ottawa, Ontario. Earn Smart, Protect Smarter.";
 
 export const metadata = {
+  // Absolute: bypasses the root layout's title template so the brand name
+  // (already in TITLE) is never appended twice.
   title: {
-    default: TITLE,
-    template: "%s | SumSmart",
+    absolute: TITLE,
   },
   description: DESCRIPTION,
-  icons: {
-    icon: "/assets/img/sm-logo.svg",
+  alternates: {
+    canonical: "/",
   },
   openGraph: {
     title: TITLE,
     description: DESCRIPTION,
+    url: "/",
+    siteName: "SumSmart Financial Services",
+    locale: "en-CA",
     type: "website",
-    // images: ["/assets/img/og-image.jpg"], // replace with real OG image when ready
+    images: [SITE_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
     title: TITLE,
     description: DESCRIPTION,
+    images: [SITE_IMAGE.url],
   },
 };
 export default function Home() {
