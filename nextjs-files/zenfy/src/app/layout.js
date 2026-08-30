@@ -35,6 +35,9 @@ export const metadata = {
     default: SITE_TITLE,
     template: "%s | SumSmart Financial Services",
   },
+  // Overridden by the src/app/favicon.ico file convention — Next.js prefers
+  // that file for the browser tab icon over this field. To change the icon,
+  // replace src/app/favicon.ico, not this value.
   icons: {
     icon: "/assets/img/sm-logo.svg",
   },
