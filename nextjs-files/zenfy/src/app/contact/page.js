@@ -2,6 +2,7 @@
 import MainLayout from "@/components/layout/MainLayout";
 import useWow from "@/hooks/useWow";
 import useContactForm from "@/hooks/useContactForm";
+import { CONTACT_PAGE_SCHEMA } from "@/lib/schema";
 import React from "react";
 
 const ContactPage = () => {
@@ -10,6 +11,12 @@ const ContactPage = () => {
     useContactForm();
   return (
     <MainLayout>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(CONTACT_PAGE_SCHEMA),
+        }}
+      />
       <div className="contact-page scroll-margin pt-120 mb-120" id="contact">
         <div className="container">
           <div className="row mb-60">

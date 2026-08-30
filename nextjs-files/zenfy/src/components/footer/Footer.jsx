@@ -119,7 +119,9 @@ const Footer = () => {
                   <ul className="rating-area">
                     <li>
                       <a
-                        href="https://www.google.com/"
+                        href="https://www.google.com/maps?cid=14074864820875028984"
+                        target="_blank"
+                        rel="noopener noreferrer"
                         className="single-rating google"
                       >
                         <div className="review">

@@ -13,6 +13,7 @@ import Home1Solution from "@/components/solution/Home1Solution";
 import Home1Testimonial from "@/components/testimonial/Home1Testimonial";
 import Home1WorkProcess from "@/components/workProcess/Home1WorkProcess";
 import { SITE_IMAGE } from "@/lib/seo";
+import { ACCOUNTING_SERVICE_SCHEMA } from "@/lib/schema";
 
 const TITLE = "SumSmart Financial Services | Ottawa Tax & Accounting";
 const DESCRIPTION =
@@ -47,6 +48,12 @@ export const metadata = {
 export default function Home() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(ACCOUNTING_SERVICE_SCHEMA),
+        }}
+      />
       <Header1 />
       <Home1Banner />
       <Home1BannerMarquee />
